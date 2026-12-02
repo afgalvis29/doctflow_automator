@@ -1,0 +1,6 @@
+# Librerías del proyecto (se instalan todas con: pip install -r requirements.txt)
+pandas       # tablas de datos (como Excel, pero en Python)
+openpyxl     # leer y escribir .xlsx
+pdfplumber   # leer texto de PDFs
+pywin32      # controlar Outlook desde Python (paso 2)
+selenium     # controlar el navegador (paso 3)
